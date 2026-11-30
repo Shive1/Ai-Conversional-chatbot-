@@ -1,0 +1,8 @@
+{
+  "name": "Remix Solstice Chat",
+  "description": "A responsive conversational AI chatbot workspace powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
